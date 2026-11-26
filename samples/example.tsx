@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import "./example.css";
 
+// * Props públicas del componente
 interface ButtonProps {
     label: string;
     onClick: () => void;
@@ -15,9 +16,12 @@ const CustomButton: React.FC<ButtonProps> = ({
     const [isHovered, setIsHovered] = useState(false);
 
     useEffect(() => {
+        // ! Este efecto corre una sola vez, no agregar dependencias
         console.log("Button mounted");
+        // // console.log({ label, disabled });
     }, []);
 
+    // TODO: agregar variantes (primary, ghost, danger)
     return (
         <button
             className={`btn ${isHovered ? "hover" : ""}`}
@@ -26,9 +30,11 @@ const CustomButton: React.FC<ButtonProps> = ({
             onMouseLeave={() => setIsHovered(false)}
             disabled={disabled}
         >
+            {/* ? ¿Mostrar un spinner mientras carga? */}
             {label}
         </button>
     );
 };
 
+// NOTE: se usa en el header y en el modal de login
 export default CustomButton;

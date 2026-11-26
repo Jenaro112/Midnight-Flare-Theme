@@ -1,8 +1,8 @@
 {
   "name": "midnight-flare",
   "displayName": "Midnight Flare",
-  "description": "A custom theme with Popping and Locking style keywords.",
-  "version": "0.0.1",
+  "description": "A dark neon theme with italic keywords, tuned for Better Comments Next.",
+  "version": "0.2.0",
   "publisher": "antigravity",
   "engines": {
     "vscode": "^1.80.0"
@@ -18,5 +18,16 @@
         "path": "./themes/midnight-flare-color-theme.json"
       }
     ]
+  },
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "dark",
+    "neon",
+    "better-comments"
+  ],
+  "galleryBanner": {
+    "color": "#14141E",
+    "theme": "dark"
   }
 }

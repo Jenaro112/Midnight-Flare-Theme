@@ -1,0 +1,5 @@
+.vscode/**
+.git/**
+samples/**
+*.py
+better-comments-settings.json

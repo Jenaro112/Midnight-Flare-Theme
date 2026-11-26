@@ -2,48 +2,75 @@
   "better-comments.tags": [
     {
       "tag": "!",
-      "color": "#FF2D00",
+      "color": "#FF6B6B",
+      "backgroundColor": "#FF2E631F",
+      "bold": true,
+      "italic": false,
       "strikethrough": false,
-      "underline": false,
-      "backgroundColor": "transparent",
-      "bold": false,
-      "italic": false
+      "underline": false
     },
     {
       "tag": "?",
-      "color": "#00E6C3",
-      "strikethrough": false,
-      "underline": false,
-      "backgroundColor": "transparent",
+      "color": "#7DCFFF",
+      "backgroundColor": "#59C2FF17",
       "bold": false,
-      "italic": false
+      "italic": false,
+      "strikethrough": false,
+      "underline": false
     },
     {
-      "tag": "//",
-      "color": "#6C6C86",
-      "strikethrough": true,
-      "underline": false,
-      "backgroundColor": "transparent",
-      "bold": false,
-      "italic": true
-    },
-    {
-      "tag": "todo",
-      "color": "#FF8A00",
-      "strikethrough": false,
-      "underline": false,
-      "backgroundColor": "transparent",
+      "tag": [
+        "todo",
+        "to-do"
+      ],
+      "color": "#FFB86C",
+      "backgroundColor": "#FF8A001F",
       "bold": true,
-      "italic": false
+      "italic": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    {
+      "tag": [
+        "fixme",
+        "bug"
+      ],
+      "color": "#FFB86C",
+      "backgroundColor": "#FF8A001F",
+      "bold": true,
+      "italic": false,
+      "strikethrough": false,
+      "underline": true
     },
     {
       "tag": "*",
-      "color": "#A6E22E",
+      "color": "#E6DB74",
+      "backgroundColor": "#FFD70014",
+      "bold": false,
+      "italic": false,
       "strikethrough": false,
-      "underline": false,
+      "underline": false
+    },
+    {
+      "tag": [
+        "note",
+        "info"
+      ],
+      "color": "#C792EA",
+      "backgroundColor": "#C792EA14",
+      "bold": false,
+      "italic": true,
+      "strikethrough": false,
+      "underline": false
+    },
+    {
+      "tag": "//",
+      "color": "#565670",
       "backgroundColor": "transparent",
-      "bold": true,
-      "italic": false
+      "bold": false,
+      "italic": true,
+      "strikethrough": true,
+      "underline": false
     }
   ]
 }
