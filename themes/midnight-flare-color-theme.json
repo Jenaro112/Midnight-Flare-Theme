@@ -278,6 +278,7 @@
     "enum": "#EFC862",
     "typeParameter": "#EFC862",
     "enumMember": "#F2A060",
+    "variable.readonly": "#F2A060",
     "namespace": "#D9D9E5",
     "decorator": "#C3A0F0",
     "selfParameter": { "foreground": "#F2678E", "fontStyle": "italic" },

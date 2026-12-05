@@ -14,8 +14,8 @@
         "fixme",
         "bug"
       ],
-      "color": "#FF9E64",
-      "backgroundColor": "#FF8A3D29",
+      "color": "#FF7F3F",
+      "backgroundColor": "#FF7F3F29",
       "bold": true,
       "italic": false,
       "strikethrough": false,
@@ -26,8 +26,8 @@
         "todo",
         "to-do"
       ],
-      "color": "#F5C26B",
-      "backgroundColor": "#F5B83D1F",
+      "color": "#F2E08C",
+      "backgroundColor": "#F2E08C1F",
       "bold": false,
       "italic": false,
       "strikethrough": false,
@@ -47,8 +47,8 @@
         "note",
         "info"
       ],
-      "color": "#B9A8F5",
-      "backgroundColor": "#A08CF017",
+      "color": "#949BFC",
+      "backgroundColor": "#949BFC17",
       "bold": false,
       "italic": false,
       "strikethrough": false,
@@ -56,9 +56,9 @@
     },
     {
       "tag": "*",
-      "color": "#ECECF4",
-      "backgroundColor": "#FFFFFF0F",
-      "bold": true,
+      "color": "#A0A86D",
+      "backgroundColor": "#A0A86D17",
+      "bold": false,
       "italic": false,
       "strikethrough": false,
       "underline": false
