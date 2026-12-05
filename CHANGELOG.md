@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.0
+- Clear hierarchy: syntax colors 20–35% less saturated, same hues; variables neutral.
+- Keywords are the only italic; comments and Better Comments tags upright.
+- Editor is the lightest surface; sidebar and chrome step down.
+- Hot pink reserved for cursor, active tab and badges; explorer selection without outline.
+- Muted bracket-pair colors, sticky scroll with its own background and shadow.
+- `activityBarTop.*` colors for the activity bar on top; modified-tab borders.
+- Better Comments tags in three levels: urgent, pending, informative.
+
 ## 0.2.0
 - Fix: function calls no longer paint their arguments green (Python).
 - Braces/brackets back to neutral; bracket-pair colors defined.

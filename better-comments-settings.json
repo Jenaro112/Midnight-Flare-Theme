@@ -3,8 +3,32 @@
     {
       "tag": "!",
       "color": "#FF6B6B",
-      "backgroundColor": "#FF2E631F",
+      "backgroundColor": "#FF4D4D33",
       "bold": true,
+      "italic": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    {
+      "tag": [
+        "fixme",
+        "bug"
+      ],
+      "color": "#FF9E64",
+      "backgroundColor": "#FF8A3D29",
+      "bold": true,
+      "italic": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    {
+      "tag": [
+        "todo",
+        "to-do"
+      ],
+      "color": "#F5C26B",
+      "backgroundColor": "#F5B83D1F",
+      "bold": false,
       "italic": false,
       "strikethrough": false,
       "underline": false
@@ -20,55 +44,31 @@
     },
     {
       "tag": [
-        "todo",
-        "to-do"
-      ],
-      "color": "#FFB86C",
-      "backgroundColor": "#FF8A001F",
-      "bold": true,
-      "italic": false,
-      "strikethrough": false,
-      "underline": false
-    },
-    {
-      "tag": [
-        "fixme",
-        "bug"
-      ],
-      "color": "#FFB86C",
-      "backgroundColor": "#FF8A001F",
-      "bold": true,
-      "italic": false,
-      "strikethrough": false,
-      "underline": true
-    },
-    {
-      "tag": "*",
-      "color": "#E6DB74",
-      "backgroundColor": "#FFD70014",
-      "bold": false,
-      "italic": false,
-      "strikethrough": false,
-      "underline": false
-    },
-    {
-      "tag": [
         "note",
         "info"
       ],
-      "color": "#C792EA",
-      "backgroundColor": "#C792EA14",
+      "color": "#B9A8F5",
+      "backgroundColor": "#A08CF017",
       "bold": false,
-      "italic": true,
+      "italic": false,
+      "strikethrough": false,
+      "underline": false
+    },
+    {
+      "tag": "*",
+      "color": "#ECECF4",
+      "backgroundColor": "#FFFFFF0F",
+      "bold": true,
+      "italic": false,
       "strikethrough": false,
       "underline": false
     },
     {
       "tag": "//",
-      "color": "#565670",
+      "color": "#5C5C74",
       "backgroundColor": "transparent",
       "bold": false,
-      "italic": true,
+      "italic": false,
       "strikethrough": true,
       "underline": false
     }

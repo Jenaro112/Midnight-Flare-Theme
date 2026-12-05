@@ -2,7 +2,7 @@
   "name": "midnight-flare",
   "displayName": "Midnight Flare",
   "description": "A dark neon theme with italic keywords, tuned for Better Comments Next.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "publisher": "antigravity",
   "engines": {
     "vscode": "^1.80.0"
