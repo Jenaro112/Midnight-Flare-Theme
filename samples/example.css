@@ -2,30 +2,30 @@
 
 /* Main application layout */
 body {
-  margin: 0;
-  padding: 0;
-  /* * Colores base sacados del theme */
-  background-color: #14141e;
-  color: #e0e0eb;
-  font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+    /* * Colores base sacados del theme */
+    background-color: #14141e;
+    color: #e0e0eb;
+    font-family: "Roboto", sans-serif;
 }
 
 /* TODO: pasar a CSS grid */
 .container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 #main-title {
-  font-size: 2rem;
-  color: #ff2e63;
-  /* // letter-spacing: 2px; */
+    font-size: 2rem;
+    color: #ff2e63;
+    /* // letter-spacing: 2px; */
 }
 
 /* ! No cambiar el scale: rompe el layout en mobile */
 #main-title:hover {
-  text-decoration: underline;
-  transform: scale(1.05);
-  /* ? ¿Agregar una transición? */
+    text-decoration: underline;
+    transform: scale(1.05);
+    /* ? ¿Agregar una transición? */
 }
