@@ -405,6 +405,25 @@
       "settings": { "foreground": "#86B8E0", "fontStyle": "" }
     },
     {
+      "name": "Units (px, rem, ms): upright",
+      "scope": ["keyword.other.unit"],
+      "settings": { "foreground": "#F2A060", "fontStyle": "" }
+    },
+    {
+      "name": "Primitive and Java types (same gold as Python and TypeScript)",
+      "scope": [
+        "storage.type.primitive",
+        "storage.type.java",
+        "storage.type.generic.java",
+        "storage.type.object.array.java",
+        "storage.type.built-in",
+        "source.cs keyword.type",
+        "source.go storage.type",
+        "keyword.other.type.php"
+      ],
+      "settings": { "foreground": "#EFC862", "fontStyle": "" }
+    },
+    {
       "name": "TypeScript type punctuation (: ? | &)",
       "scope": ["keyword.operator.type", "keyword.operator.optional"],
       "settings": { "foreground": "#80809A", "fontStyle": "" }

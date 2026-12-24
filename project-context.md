@@ -40,6 +40,7 @@ Midnight Flare es un theme oscuro para VS Code, de estilo neón con keywords en 
 - **Solo los keywords van en itálica**: la itálica de JetBrains Mono cansa en textos largos. Comentarios y tags van derechos, y los tags heredan el estilo del comentario.
 - **Las variables van en color neutro**: son lo más frecuente del código y el color debe quedar para lo que importa.
 - **Las `const` locales de TypeScript y JavaScript también van en neutro**: el naranja de las constantes queda para las de nivel de archivo (como `MAX_ITEMS`).
+- **Los tipos van en dorado en todos los lenguajes**, también los primitivos (`int`, `string`): el rosa itálica queda para los keywords.
 - **Una sola guía de indentación**: sin puntos de espacio, sin Indent Rainbow y sin guías de llaves. Juntos generaban la mayor parte del ruido.
 - **Distribución "Enfocada"**: el usuario trabaja en una notebook con una sola ventana, y lo escaso es el ancho para el código.
 - **Solo Copilot como asistente de IA**: Gemini se quitó para que no compitan por las sugerencias.
