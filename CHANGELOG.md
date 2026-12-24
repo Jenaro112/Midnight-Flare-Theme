@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+- TypeScript/JavaScript: local `const` variables are neutral, like Python variables; file-level constants stay orange.
+- TypeScript/JavaScript: built-in methods (`.map()`, `.filter()`, `.log()`) use the same green as any other method.
+- TypeScript: type punctuation (`:`, `?`, `|`) is gray instead of operator blue.
+
 ## 0.3.0
 - Clear hierarchy: syntax colors 20–35% less saturated, same hues; variables neutral.
 - Keywords are the only italic; comments and Better Comments tags upright.

@@ -271,6 +271,10 @@
     "method": "#A9DC62",
     "function.defaultLibrary": "#C3A0F0",
     "method.defaultLibrary": "#C3A0F0",
+    "method.defaultLibrary:typescript": "#A9DC62",
+    "method.defaultLibrary:typescriptreact": "#A9DC62",
+    "method.defaultLibrary:javascript": "#A9DC62",
+    "method.defaultLibrary:javascriptreact": "#A9DC62",
     "class": "#EFC862",
     "class.defaultLibrary": "#EFC862",
     "type": "#EFC862",
@@ -279,6 +283,7 @@
     "typeParameter": "#EFC862",
     "enumMember": "#F2A060",
     "variable.readonly": "#F2A060",
+    "variable.readonly.local": "#D9D9E5",
     "namespace": "#D9D9E5",
     "decorator": "#C3A0F0",
     "selfParameter": { "foreground": "#F2678E", "fontStyle": "italic" },
@@ -398,6 +403,11 @@
       "name": "Operators",
       "scope": ["keyword.operator", "storage.type.function.arrow"],
       "settings": { "foreground": "#86B8E0", "fontStyle": "" }
+    },
+    {
+      "name": "TypeScript type punctuation (: ? | &)",
+      "scope": ["keyword.operator.type", "keyword.operator.optional"],
+      "settings": { "foreground": "#80809A", "fontStyle": "" }
     },
     {
       "name": "Word operators (new, typeof, instanceof, in, and, or, not)",
